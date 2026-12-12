@@ -6,13 +6,17 @@ import net.minecraftforge.common.config.Configuration;
 
 public class Config {
 
-    public static String greeting = "Hello World";
+    public static Configuration configuration;
+    public static int updates = 60;
 
     public static void synchronizeConfiguration(File configFile) {
-        Configuration configuration = new Configuration(configFile);
+        configuration = new Configuration(configFile);
+        sync();
+    }
 
-        greeting = configuration.getString("greeting", Configuration.CATEGORY_GENERAL, greeting, "How shall I greet?");
-
+    public static void sync() {
+        updates = configuration.getInt("Updates per second", Configuration.CATEGORY_GENERAL, 0, 0, 1000,
+            "Display updates per second (0 = match monitor refresh rate)");
         if (configuration.hasChanged()) {
             configuration.save();
         }
