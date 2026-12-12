@@ -14,7 +14,9 @@ import cpw.mods.fml.common.event.FMLServerStartingEvent;
     modid = FPSToTheTrashArchaic.MODID,
     version = Tags.VERSION,
     name = "FPS to the Trash: Archaic",
-    acceptedMinecraftVersions = "*",
+    acceptedMinecraftVersions = "[1.7.10]",
+    acceptableRemoteVersions = "*",
+    dependencies = "required-after:unimixins",
     guiFactory = "com.kuliiuu.fpstothetrasharchaic.gui.GuiFactory")
 public class FPSToTheTrashArchaic {
 
