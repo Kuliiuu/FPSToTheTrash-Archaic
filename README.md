@@ -34,4 +34,4 @@
 <strong>Creative Commons Zero v1.0 Universal License</strong></p>
 </div>
 
-<p align="center"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">https://creativecommons.org/publicdomain/zero/1.0/</a></p></div>
+<p align="center"><a href="https://creativecommons.org/publicdomain/zero/1.0/">https://creativecommons.org/publicdomain/zero/1.0/</a></p></div>
