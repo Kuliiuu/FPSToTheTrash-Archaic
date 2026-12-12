@@ -15,7 +15,12 @@ public class Config {
     }
 
     public static void sync() {
-        updates = configuration.getInt("Updates per second", Configuration.CATEGORY_GENERAL, 0, 0, 1000,
+        updates = configuration.getInt(
+            "Updates per second",
+            Configuration.CATEGORY_GENERAL,
+            0,
+            0,
+            1000,
             "Display updates per second (0 = match monitor refresh rate)");
         if (configuration.hasChanged()) {
             configuration.save();

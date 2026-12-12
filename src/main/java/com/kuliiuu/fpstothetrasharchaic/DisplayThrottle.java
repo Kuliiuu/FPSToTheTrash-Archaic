@@ -10,7 +10,8 @@ public final class DisplayThrottle {
     private static int getRate() {
         if (Config.updates > 0) return Config.updates;
         if (autoRate < 0) {
-            int hz = Display.getDesktopDisplayMode().getFrequency();
+            int hz = Display.getDesktopDisplayMode()
+                .getFrequency();
             autoRate = hz > 1 ? hz + 1 : 60;
             FPSToTheTrashArchaic.LOG.info("Detected refresh rate: " + hz + " Hz, using " + autoRate);
         }

@@ -10,13 +10,20 @@ import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import cpw.mods.fml.common.event.FMLServerStartingEvent;
 
-@Mod(modid = FPSToTheTrashArchaic.MODID, version = Tags.VERSION, name = "FPS to the Trash: Archaic", acceptedMinecraftVersions = "*", guiFactory = "com.kuliiuu.fpstothetrasharchaic.gui.GuiFactory")
+@Mod(
+    modid = FPSToTheTrashArchaic.MODID,
+    version = Tags.VERSION,
+    name = "FPS to the Trash: Archaic",
+    acceptedMinecraftVersions = "*",
+    guiFactory = "com.kuliiuu.fpstothetrasharchaic.gui.GuiFactory")
 public class FPSToTheTrashArchaic {
 
     public static final String MODID = "fpstothetrasharchaic";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
-    @SidedProxy(clientSide = "com.kuliiuu.fpstothetrasharchaic.ClientProxy", serverSide = "com.kuliiuu.fpstothetrasharchaic.CommonProxy")
+    @SidedProxy(
+        clientSide = "com.kuliiuu.fpstothetrasharchaic.ClientProxy",
+        serverSide = "com.kuliiuu.fpstothetrasharchaic.CommonProxy")
     public static CommonProxy proxy;
 
     @Mod.EventHandler
