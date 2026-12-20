@@ -5,6 +5,7 @@
   
 <div align="center">
  <p><strong>Disclaimer: technically NOT an optimization mod</strong></p>
+  <h3>Feel free to use in modpacks!</h3>
    <p><strong>Requires Unimixins to work!</strong></p>
   <p>This is a backport of <a href="https://modrinth.com/mod/fps-to-the-trash">FPS to the trash</a> to 1.7.10</p>
  <p>Here's a glimpse of the release version: 5800 FPS on a 5 5600H (w/ ArchaicFix, Angelica)! (Set to 60 updates)</p>
